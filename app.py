@@ -7,13 +7,9 @@ columns = joblib.load("feature_columns.pkl")
 
 
 st.set_page_config(
-    page_title="Predict House Price",
+    page_title="Yoww's Predict House Price",
     layout="centered"
 )
-
-st.title("Predict House Price")
-st.write("Jika ini muncul, Streamlit bekerja")
-
 
 st.title("Predict House Price")
 
